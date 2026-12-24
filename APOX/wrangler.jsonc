@@ -1,0 +1,20 @@
+{
+  "name": "apox-xadrez",
+  "main": "worker.js",
+  "compatibility_date": "2025-01-01",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB"
+    }
+  ],
+  "secrets": {
+    "required": [
+      "RESEND_API_KEY",
+      "RESEND_API_KEY_2"
+    ]
+  }
+}
