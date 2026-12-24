@@ -1,6 +1,6 @@
 # APOX
 ## 🔗 Acesse
-https://site-apox.onrender.com
+- https://apox.freecode.page/
 
 ## 🛠 Tecnologias
 - HTML
