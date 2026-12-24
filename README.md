@@ -8,6 +8,7 @@ https://sistema-apox.onrender.com/
 - JavaScript
 - FreeCode
 - 21st.dev
+- Resend
 ## 📸 Preview
 
 ## MIT License
